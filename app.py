@@ -325,6 +325,7 @@ def handle_like():
             "LikesbeforeCommand": int(before["likes"]),
             "PlayerNickname": str(after["name"]),
             "UID": int(after["uid"]),
+            "status": status_value
         })
     except Exception as e:
         return jsonify({"error": "config_or_runtime_error", "detail": str(e)}), 500
