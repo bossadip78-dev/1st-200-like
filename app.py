@@ -138,7 +138,7 @@ async def send_request(encrypted_uid, token, url):
         'Expect': "100-continue",
         'X-Unity-Version': "2018.4.11f1",
         'X-GA': "v1 1",
-        'ReleaseVersion': "OB54"
+        'ReleaseVersion': "OB55"
     }
     async with aiohttp.ClientSession() as session:
         async with session.post(url, data=edata, headers=headers) as resp:
@@ -179,7 +179,7 @@ def make_request(encrypted, server_name, token):
         'Expect': "100-continue",
         'X-Unity-Version': "2018.4.11f1",
         'X-GA': "v1 1",
-        'ReleaseVersion': "OB54"
+        'ReleaseVersion': "OB55"
     }
     resp = requests.post(url, data=edata, headers=headers, verify=False, timeout=30)
     binary = bytes.fromhex(resp.content.hex())
