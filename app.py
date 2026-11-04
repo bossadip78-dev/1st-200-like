@@ -167,7 +167,7 @@ def make_request(encrypted, server_name, token):
     elif s in {"BR", "US", "SAC", "NA"}:
         url = "https://client.us.freefiremobile.com/GetPlayerPersonalShow"
     else:
-        url = "https://clientbp.ggpolarbear.com/GetPlayerPersonalShow"
+        url = "https://clientbp.ppmainecoonghj.com/GetPlayerPersonalShow"
 
     edata = bytes.fromhex(encrypted)
     headers = {
@@ -298,7 +298,7 @@ def handle_like():
         elif server_name in {"BR", "US", "SAC", "NA"}:
             url = "https://client.us.freefiremobile.com/LikeProfile"
         else:
-            url = "https://clientbp.ggpolarbear.com/LikeProfile"
+            url = "https://clientbp.ppmainecoonghj.com/LikeProfile"
         asyncio.run(send_multiple_requests(uid, server_name, url))
 
         # AFTER
